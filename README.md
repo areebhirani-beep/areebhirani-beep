@@ -8,14 +8,7 @@
 **locket** · product & growth intern · may to aug 2026<br>
 first high school intern they hired. user research on retention, 3 features shipped in the live app with my intern partner
 
-### switchboard
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bus-dark.svg">
-  <img src="assets/bus-light.svg" width="100%" alt="four terminals and an integrator passing messages over one bus">
-</picture>
-
-a harness that runs a team of coding agents as separate terminals on one repo. they talk over a shared message bus and answer each other mid-task, and only the integrator touches git. five terminals passed 1,570 messages in about 48 hours on the last app i built with it, and the messages above are real ones from that run.
 
 ### this year
 
