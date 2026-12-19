@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
-  <img src="assets/intro-light.svg" width="100%" alt="areeb hirani. i like to build software and tools to make an impact.">
+  <img src="assets/intro-light.svg" width="100%" alt="areeb hirani">
 </picture>
 
 
