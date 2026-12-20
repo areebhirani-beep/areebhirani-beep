@@ -1,14 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
-  <img src="assets/intro-light.svg" width="100%" alt="areeb hirani">
-</picture>
-
-
-### this year
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/areebhirani-beep/areebhirani-beep/output/graph-dark.svg">
-  <img src="https://raw.githubusercontent.com/areebhirani-beep/areebhirani-beep/output/graph-light.svg" width="100%" alt="contribution graph for the last year">
+  <img src="https://raw.githubusercontent.com/areebhirani-beep/areebhirani-beep/output/graph-light.svg" width="100%" alt="areeb hirani, contributions in the last year">
 </picture>
 
-areeb.hirani@gmail.com · [linkedin](https://www.linkedin.com/in/areeb-hirani-2a19a337a/)
+<p align="right"><img src="https://komarev.com/ghpvc/?username=areebhirani-beep&label=profile%20views&color=26a641&style=flat-square" alt="profile views"></p>
